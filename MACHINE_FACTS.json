@@ -1,0 +1,49 @@
+{
+  "os": "Linux madara 6.17.7-arch1-1 #1 SMP PREEMPT_DYNAMIC Sun, 02 Nov 2025 17:27:22 +0000 x86_64 GNU/Linux",
+  "memory": {
+    "total": "14Gi",
+    "used": "6.1Gi",
+    "free": "969Mi",
+    "shared": "218Mi",
+    "buff_cache": "8.4Gi",
+    "available": "8.8Gi",
+    "swap_total": "4.0Gi",
+    "swap_used": "30Mi",
+    "swap_free": "4.0Gi"
+  },
+  "cpu": {
+    "architecture": "x86_64",
+    "vendor": "AuthenticAMD",
+    "model": "AMD Ryzen 7 6800H with Radeon Graphics",
+    "cpus": 16,
+    "cores_per_socket": 8,
+    "threads_per_core": 2,
+    "max_mhz": 4787.0820,
+    "min_mhz": 403.7300
+  },
+  "gpu": [
+    "NVIDIA Corporation GA106M [GeForce RTX 3060 Mobile / Max-Q] (rev a1)",
+    "Advanced Micro Devices, Inc. [AMD/ATI] Rembrandt [Radeon 680M] (rev c8)"
+  ],
+  "disk": [
+    {
+      "filesystem": "/dev/mapper/root",
+      "size": "475G",
+      "used": "40G",
+      "avail": "435G",
+      "use_percent": "9%",
+      "mounted_on": "/"
+    },
+    {
+      "filesystem": "/dev/nvme0n1p1",
+      "size": "2.0G",
+      "used": "1.3G",
+      "avail": "746M",
+      "use_percent": "64%",
+      "mounted_on": "/boot"
+    }
+  ],
+  "hostname": "madara",
+  "uptime": "21:02:45 up 13:23, 1 user, load average: 0.35, 0.33, 0.40",
+  "graphics_interface": "wayland"
+}

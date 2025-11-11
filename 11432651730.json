@@ -1,0 +1,21 @@
+{
+  "identificacao": {
+    "cpf": "11432651730",
+    "nome": "andre batista millet neves",
+    "data_nascimento": "1985-04-26",
+    "sexo": "masculino"
+  },
+  "contato": {
+    "telefone_celular": "21968431805",
+    "email": "andremillet@gmail.com"
+  },
+  "endereco": {
+    "logradouro": "rua mario agostinelli",
+    "numero": "150",
+    "complemento": "bloco 2, 604",
+    "bairro": "barra olimpica",
+    "cidade": "rio de janeiro",
+    "estado": "rio de janeiro",
+    "cep": "22775046"
+  }
+}
